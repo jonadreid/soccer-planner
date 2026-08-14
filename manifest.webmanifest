@@ -1,0 +1,17 @@
+{
+  "name": "Soccer Planner",
+  "short_name": "Soccer Planner",
+  "description": "Soccer Planner family game dashboard",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#073539",
+  "theme_color": "#073539",
+  "icons": [
+    {
+      "src": "soccer-planner-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
